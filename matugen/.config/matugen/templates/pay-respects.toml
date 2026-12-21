@@ -1,9 +1,9 @@
 [colors]
 # Parts to correct and error messages
-wrong = "{{colors.error.default.hex}}"
+wrong = "{{colors.error.dark.hex}}"
 # Confirmations and successful states
-correct = "{{colors.tertiary.default.hex}}"
+correct = "{{colors.tertiary.dark.hex}}"
 # Unchanged parts and interface elements
-accent = "{{colors.primary.default.hex}}"
+accent = "{{colors.primary.dark.hex}}"
 # Keep the terminal foreground (ghostty is already matugen-themed)
 normal = "none"
