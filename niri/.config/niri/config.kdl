@@ -252,3 +252,6 @@ include optional=true "dms/outputs.kdl"
 include optional=true "dms/cursor.kdl"
 include optional=true "dms/input.kdl"
 include "dms/windowrules.kdl"
+
+// Machine-local additions, not in the dotfiles. Last, so it can override the above.
+include optional=true "local.kdl"
