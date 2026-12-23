@@ -53,3 +53,6 @@ theme = matugen
 
 # Profile overrides: present only when the profile's ghostty package is stowed
 config-file = ?gnome
+
+bell-features = audio
+bell-audio-path = /usr/share/sounds/freedesktop/stereo/bell.oga
