@@ -1,5 +1,7 @@
 # Interactive shell: tool hooks and startup output.
 
+bindkey '^?' vi-backward-delete-char
+
 # fzf
 [ -f ~/.fzf.zsh ] && source ~/.fzf.zsh
 [ -f ~/.fzf.zsh ] && source "$HOME/.config/fzf/fzf-config"
