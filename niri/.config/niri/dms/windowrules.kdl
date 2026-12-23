@@ -13,6 +13,30 @@ window-rule {
     open-maximized true
 }
 
+// @id=wr_1796976930368902613 @name=com.github.neithern.g4music
+window-rule {
+    match app-id="^com.github.neithern.g4music$"
+    open-maximized true
+}
+
+// @id=wr_1796976960126168953 @name=firefox-esr
+window-rule {
+    match app-id="^firefox-esr$"
+    open-maximized true
+}
+
+// @id=wr_1796977081562980730 @name=google-chrome
+window-rule {
+    match app-id="^google-chrome$"
+    open-maximized true
+}
+
+// @id=wr_1797583740605620193 @name=md.obsidian.Obsidian
+window-rule {
+    match app-id="^md.obsidian.Obsidian$"
+    open-maximized true
+}
+
 // @id=dms-window-opaque @name=DMS Window Opaque
 window-rule {
     match app-id="^(dev\\.duxlabs\\.shell|com\\.danklinux\\.dms)$"
