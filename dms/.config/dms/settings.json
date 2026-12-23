@@ -2,7 +2,7 @@
   "dmsWindowsFloatingSeeded": [
     "niri"
   ],
-  "configVersion": 42,
+  "configVersion": 52,
   "connectedFrameBarStyleBackups": {},
   "frameEnabled": false,
   "batteryAutoPowerSaver": true,
@@ -61,8 +61,32 @@
       "rightWidgets": [
         "systemTray",
         "clipboard",
-        "cpuUsage",
-        "memUsage",
+        {
+          "enabled": true,
+          "id": "sysmon",
+          "popout": "processes",
+          "metrics": [
+            {
+              "device": "cpu",
+              "vals": [
+                "usage"
+              ]
+            }
+          ]
+        },
+        {
+          "enabled": true,
+          "id": "sysmon",
+          "popout": "processes",
+          "metrics": [
+            {
+              "device": "memory",
+              "vals": [
+                "used"
+              ]
+            }
+          ]
+        },
         "notificationButton",
         "battery",
         "controlCenterButton"
@@ -87,7 +111,7 @@
       "maximizeWidgetIcons": false,
       "maximizeWidgetText": false,
       "widgetPadding": 8,
-      "batteryColorMode": "theme",
+      "batteryColorMode": "lowcharging",
       "gothCornersEnabled": false,
       "gothCornerRadiusOverride": false,
       "gothCornerRadiusValue": 12,
@@ -154,8 +178,32 @@
       "rightWidgets": [
         "systemTray",
         "clipboard",
-        "cpuUsage",
-        "memUsage",
+        {
+          "enabled": true,
+          "id": "sysmon",
+          "popout": "processes",
+          "metrics": [
+            {
+              "device": "cpu",
+              "vals": [
+                "usage"
+              ]
+            }
+          ]
+        },
+        {
+          "enabled": true,
+          "id": "sysmon",
+          "popout": "processes",
+          "metrics": [
+            {
+              "device": "memory",
+              "vals": [
+                "used"
+              ]
+            }
+          ]
+        },
         "notificationButton",
         "battery",
         "controlCenterButton"
@@ -180,7 +228,7 @@
       "maximizeWidgetIcons": false,
       "maximizeWidgetText": false,
       "widgetPadding": 8,
-      "batteryColorMode": "theme",
+      "batteryColorMode": "lowcharging",
       "gothCornersEnabled": false,
       "gothCornerRadiusOverride": false,
       "gothCornerRadiusValue": 12,
@@ -367,6 +415,7 @@
       "spacing": 8,
       "itemSpacing": 8,
       "margin": 8,
+      "notch": false,
       "bottomGap": 0,
       "transparency": 1,
       "followInterfaceStyle": true,
@@ -374,10 +423,12 @@
       "smartAutoHide": false,
       "useOverlayLayer": false,
       "editOnRightClick": false,
+      "showEditWidgetsInContextMenu": true,
       "showOnFullscreen": false,
       "openOnOverview": false,
       "groupByApp": true,
       "separatePinnedAndRunningApps": true,
+      "showRunningApps": true,
       "restoreSpecialWorkspaceOnClick": false,
       "isolateDisplays": false,
       "indicatorStyle": "circle",
@@ -441,7 +492,26 @@
   "updaterCheckOnStart": true,
   "updaterNotify": true,
   "updaterUpgradeInWindow": false,
-  "desktopWidgetInstances": [],
+  "desktopWidgetInstances": [
+    {
+      "id": "dw_1797849097491_dyv4unkai",
+      "widgetType": "desktopClock",
+      "name": "Clock",
+      "enabled": true,
+      "config": {
+        "style": "analog",
+        "transparency": 0.8,
+        "colorMode": "primary",
+        "customColor": "#ffffff",
+        "showDate": true,
+        "showAnalogNumbers": false,
+        "showAnalogSeconds": true,
+        "displayPreferences": [
+          "all"
+        ]
+      }
+    }
+  ],
   "terminalsAlwaysDark": true,
   "cursorSettings": {
     "theme": "macOS-White",
@@ -463,18 +533,7 @@
       "cursorHideTimeout": 0
     }
   },
-  "notificationRules": [
-    {
-      "enabled": true,
-      "field": "appName",
-      "pattern": "wp-tui",
-      "matchType": "contains",
-      "action": "ignore",
-      "urgency": "default",
-      "bypassDnd": false,
-      "conditions": []
-    }
-  ],
+  "notificationRules": [],
   "dashOptions": {
     "media": {
       "lyrics": false
@@ -491,5 +550,15 @@
       "weekends": true
     }
   },
-  "audioVisualizerEnabled": true
+  "audioVisualizerEnabled": true,
+  "notificationShowTimeoutBar": true,
+  "notificationFocusedMonitor": true,
+  "notificationPopupPrivacyMode": true,
+  "motionDuration": 0,
+  "controlCenterColumns": 8,
+  "clockFormat": "24h",
+  "showWeekNumber": true,
+  "firstDayOfWeek": 1,
+  "clockDateFormat": "dddd, MMMM d",
+  "audioShowStreamDevices": false
 }
